@@ -1,0 +1,11 @@
+langchain
+langchain-community
+langchain-core
+ollama
+openai
+gradio
+numpy
+faiss-cpu
+pypdf
+transformers
+sentence-transformers
